@@ -1,0 +1,35 @@
+{
+  "manifest_version": 3,
+  "name": "Ultimate Chess Analysis Suite",
+  "version": "2.1",
+  "icons": {
+    "16": "icon.png",
+    "48": "icon.png",
+    "128": "icon.png"
+  },
+  "browser_specific_settings": {
+    "gecko": {
+      "id": "chesscheatextension@gmail.com"
+    }
+  },
+  "description": "Advanced real-time chess analysis with Stockfish engine, beautiful UI, multi-line analysis, and stealth mode. Educational purposes only.",
+  "content_scripts": [
+    {
+      "js": [
+        "scripts/main.js"
+      ],
+      "css": [
+        "scripts/styles.css"
+      ],
+      "matches": [
+        "*://*.chess.com/*"
+      ],
+      "run_at": "document_end"
+    }
+  ],
+  "permissions": [],
+  "host_permissions": [
+    "https://www.chess.com/*",
+    "https://chess.com/*"
+  ]
+}

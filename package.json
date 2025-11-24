@@ -1,0 +1,35 @@
+{
+  "name": "chesscheat",
+  "version": "2.0.0",
+  "description": "Ultimate Chess Analysis Suite - Advanced real-time chess analysis with beautiful UI",
+  "main": "scripts/main.js",
+  "scripts": {
+    "test": "echo \"No tests specified\"",
+    "build": "echo \"Building extension...\"",
+    "dev": "echo \"Development mode\""
+  },
+  "keywords": [
+    "chess",
+    "analysis",
+    "stockfish",
+    "chess.com",
+    "browser-extension",
+    "ai",
+    "game-analysis"
+  ],
+  "author": "Chess Analysis Team",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/yourusername/chesscheat"
+  },
+  "bugs": {
+    "url": "https://github.com/yourusername/chesscheat/issues"
+  },
+  "homepage": "https://github.com/yourusername/chesscheat#readme",
+  "engines": {
+    "node": ">=14.0.0"
+  },
+  "devDependencies": {},
+  "dependencies": {}
+}
